@@ -5,8 +5,8 @@ date: 2026-03-31T10:35:20+08:00
 author: John Wu
 description:
 tags: ['ramblings', 'hiking']
-toc: true
-draft: true
+toc: false
+draft: false
 
 ---
 
@@ -15,9 +15,11 @@ I have a couple of tech articles lined up especially after picoCTF 2026 and I ju
 
 # Basic Info
 
-On 3/29 I went on a hike to 南橫三星, which translated is the Three Southern Stars.
+On 3/29 I went on a hike to 南橫三星, which translated is The Three Southern Stars.
 The peaks we got to were: 塔關山 (Taguanshan) and 關山領山(Guanshanling).
 These peaks are relatively easy to hike, the difficulty is in the drive up there.
+
+![traffic station](/images/ramblings/the-three-southern-stars/traffic-stop.webp)
 
 Our plan was:
 
@@ -36,15 +38,21 @@ The trail itself is 2.2km ascent and 2.2km descent, a relatively easy hike but p
 We took roughly 1 hour 53 minutes to get to the top, and 1 hour 47 minutes to get back down.
 In total, around 3 hours and 38 minutes.
 
+![taguanshan police station](/images/ramblings/the-three-southern-stars/taguanshan-policestation.webp)
+
 During this hike, it had rained a little the day before so the ground was slippery and hard to navigate.
 Terrain wise, this was one of the harder ones to walk.
 It's quite similar to the trail near the top of 北大武(Beidawu).
 Lots of roots to grab on to, lots of steep terrain.
 
+![taguanshan pose](/images/ramblings/the-three-southern-stars/taguanshan-pose.webp)
+
 If you enjoy the scenary of being in a forest, this hike is quite beautiful.
 If not, and you prefer the scenary of vast mountains and clouds, then it would be worth it to get to the top.
 We were unfortunate enough to only see a wall of white around us at the top.
 I think if we went later in the day then we would've had a much better view.
+
+![taguanshan peak](/images/ramblings/the-three-southern-stars/taguanshan-peak.webp)
 
 ## 關山領山 (Guanshanling)
 
@@ -63,6 +71,13 @@ My buddy enjoyed the rock climbing aspect of the mountain but if you don't, you 
 The scenary here was much better because almost the entire hike if you look around you'll see vast mountain ranges.
 Unfortunately because the trail was so dusty and rocky, my eyes were mostly filled with sand.
 I think I would've enjoyed the rock climbing aspect more if I wasn't dying from light acute mountain sickness.
+
+### Gallery
+![guanshanling tunnel](/images/ramblings/the-three-southern-stars/guanshanling-tunnel.webp)
+![guanshanling rope](/images/ramblings/the-three-southern-stars/guanshanling-rope.webp)
+![guanshanling trail](/images/ramblings/the-three-southern-stars/guanshanling-trail.webp)
+![guanshanling peak](/images/ramblings/the-three-southern-stars/guanshanling-peak.webp)
+![guanshanling rockpose](/images/ramblings/the-three-southern-stars/guanshanling-rockpose.webp)
 
 # My Difficulties and Challenges
 

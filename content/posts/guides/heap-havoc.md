@@ -6,7 +6,7 @@ author: John Wu
 description:
 tags: ['tech', 'ctfs', 'guides', 'pwn']
 toc: true
-draft: true
+draft: false
 
 ---
 
@@ -153,8 +153,12 @@ Heaps begin with the heap header which tells the system to Memory ALLOCate how m
 Knowing this, if the objects in the heap are right next to each other and I can overflow with arguments, then that `char *name;` value is lookin g quite vulnerable because of this line `strcpy(i1->name, argv[1]);`.
 
 Unfortunately, we can't immediately overwrite the callback function to `winner()` and win.
-We must first *overwrite it to a function that we can overwrite the address of!*
+We must overwrite the vulnerable `strcpy(i2->name, argv[2]);` to point to a function we can change.
 
+
+The reason we want to overwrite it to `puts()` is because RELRO is not enabled.
+RELRO, or RELocation Read-Only makes the Global Offset Table (GOT) read only, so we can't exploit and modify the pointers.
+The GOT is used because it's a predictable target and bypasses the No eXecute (NX) protection.
 If we disassemble `main()`, the last function call after `callback()` is `puts()`:
 
 ```asm
@@ -200,7 +204,7 @@ Non-debugging symbols:
 ## Goal
 
 The goal here is to overflow up until we need to `callback()` and then overwrite the `puts()` function pointer into `winner()`.
-The way to get there is by overflowing up until i1 is overflown and i2's callback is reached.
+The way to get there is by overflowing up until i1 is overflown and `i2->name` is reached since the vulnerable `strcpy()` is called on `i2->name`;
 To get this offset, we must do some hex subtracting.
 
 ```txt
@@ -317,7 +321,7 @@ $4 = 0x14
 
 Here, I run the program with the arguments `hello` and `world`, then search for the location of where "hello" is and how far it is from the pointer to the first argument and calculate their offsets from each other.
 This results in `0x14`.
-This means that we need a padding of 14 bytes to get from i1 to i2 and override the `callback()` to `puts()`.
+This means that we need a padding of 14 bytes to get from i1 to i2 and override the `callback()` call to `puts()`.
 
 The reason we can't just overwrite the pointer to the address of `winner()` is because it would be trying to write your overflown argv[2] into the `winner()` location.
 It's kind of like overwriting the pointer first, then you write a new location so the program dereferences the old pointer and have it point somewhere else.
@@ -328,7 +332,7 @@ Here is what `solve.py` would look like for this:
 from pwn import *
 
 puts_func_location = p32(0x0804c028)
-arg1 = b'A'*20 + got_func # Padding 0x14 (20 bytes)
+arg1 = b'A'*20 + puts_func_location # Padding 0x14 (20 bytes)
 ```
 
 For the second argument we want to give the program where we want it to jump.
@@ -368,3 +372,5 @@ python3 solve.py
 # References
 
 The only reason I solved this challenge was because of the [nightmare book.](https://guyinatuxedo.github.io/24-heap_overflow/protostar_heap1/index.html)
+
+[GOT reference](https://ctf101.org/binary-exploitation/what-is-the-got/)

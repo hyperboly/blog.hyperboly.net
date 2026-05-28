@@ -5,7 +5,7 @@ description: "John Wu's writings about tech and stuff"
 
 <img
     id="me"
-    src="/images/me.webp"
+    src="/images/me2.jpeg"
     alt="A picture of me">
 
 # Hi

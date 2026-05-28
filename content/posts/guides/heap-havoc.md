@@ -1,6 +1,6 @@
 ---
 
-title: "Heap Havoc"
+title: "PicoCTF - Heap Havoc"
 date: 2026-03-31T17:57:17+08:00
 author: John Wu
 description:

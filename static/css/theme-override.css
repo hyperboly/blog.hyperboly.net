@@ -1,25 +1,61 @@
-footer { font-size: 90% },
+:root {
+    color-scheme: light dark;
+}
 
-a:link {
-  color: blue;
-  background-color: transparent;
-  text-decoration: none;
+footer { 
+    font-size: 90%; 
+}
+
+a, a:link {
+    color: blue;
+    background-color: transparent;
+    text-decoration: none;
 }
 
 a:visited {
-  color: orange;
-  background-color: transparent;
-  text-decoration: none;
+    color: orange;
+    background-color: transparent;
+    text-decoration: none;
 }
 
 a:hover {
-  color: greenyellow;
-  background-color: transparent;
-  text-decoration: underline;
+    color: greenyellow;
+    background-color: transparent;
+    text-decoration: underline;
 }
 
 a:active {
-  color: yellow;
-  background-color: transparent;
-  text-decoration: underline;
+    color: yellow;
+    background-color: transparent;
+    text-decoration: underline;
+}
+
+code {
+    background-color: light-dark(#D6D6D6, #888);
+    border-radius: 3px;
+    padding: 0.2em;   
+    overflow-x: auto;  
+}
+
+#me {
+    min-width: 40px;
+    float: right;
+    padding: 10px;
+    display: block;
+}
+
+@media only screen and (min-width : 480px) {
+    #me {
+        min-width: 40px;
+        float: right;
+        margin: 0 auto;
+        padding: 10px 10px 10px 20px;
+        display: block;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    #table-of-contents {
+        background-color: light-dark(#eee, #393E41);
+    }
 }

@@ -6,25 +6,25 @@ footer {
     font-size: 90%; 
 }
 
-a, a:link {
-    color: blue;
+a, a:link, header a, header a:link {
+    color: dodgerblue;
     background-color: transparent;
     text-decoration: none;
 }
 
-a:visited {
+a:visited, header a:visited {
     color: orange;
     background-color: transparent;
     text-decoration: none;
 }
 
-a:hover {
+a:hover, header a:hover {
     color: greenyellow;
     background-color: transparent;
     text-decoration: underline;
 }
 
-a:active {
+a:active, header a:active {
     color: yellow;
     background-color: transparent;
     text-decoration: underline;

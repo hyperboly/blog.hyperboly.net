@@ -1,4 +1,6 @@
 baseURL: "https://blog.hyperboly.net/"
+relativeURLs: false
+uglyURLs: false
 languageCode: en-us
 title: HyperBlog
 theme: hugo-classic
@@ -48,4 +50,4 @@ params:
   custom_css:
     - "css/theme-override.css"
   description: "My blog because it's cool"
-  footer: "John Wu | [Github](https://github.com/hyperboly/blog.hyperboly.net.git) | [Email](mailto:johnwuonmail@gmail.com)"
+  footer: "John Wu | [Github](https://github.com/hyperboly) | [Email](mailto:johnwuonmail@gmail.com)"

@@ -1,0 +1,11 @@
+{
+  "name": "blog-hyperboly-net",
+  "compatibility_date": "2026-12-20",
+  "build": {
+    "command": "hugo --gc --minify"
+  },
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
